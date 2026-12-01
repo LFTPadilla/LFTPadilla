@@ -21,6 +21,10 @@ featured_projects:
     name: "portfolio"
     url: "https://devpipe.net"
     description: "Personal engineering portfolio, blog, and curated technical archive"
+  devpipe_ai_labs:
+    name: "DevPipe AI Labs"
+    url: "https://ai-labs.devpipe.net"
+    description: "Personal inventory of AI tools, experiments, and practical guides"
 
 sections:
   - name: "Bio & Introduction"
