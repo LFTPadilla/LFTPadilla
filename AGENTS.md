@@ -11,7 +11,7 @@ This repository (`LFTPadilla/LFTPadilla`) is the special GitHub Profile reposito
 
 1. **Role & Positioning:**
    - Highlights Felipe's background as an AI-Native Software Engineer specializing in agentic development systems, backend engineering, cloud infrastructure (AWS), data platforms, and developer productivity.
-   - Highlights core production projects: [`agent-dev-kit`](https://github.com/LFTPadilla/agent-dev-kit), `blackrack-platform`, and enterprise migration case studies.
+   - Highlights public projects such as [`agent-dev-kit`](https://github.com/LFTPadilla/agent-dev-kit), enterprise migration case studies, and DevPipe AI Labs.
 
 2. **Single Sources of Truth (SSoT):**
    - **Profile Content:** Canonical source is [`README.md`](README.md).
@@ -27,7 +27,8 @@ This repository (`LFTPadilla/LFTPadilla`) is the special GitHub Profile reposito
 | Asset | Target / Coordinate | Description |
 |---|---|---|
 | **GitHub Profile** | `https://github.com/LFTPadilla` | Public profile page rendering this README |
-| **Personal Site** | `https://devpipe.net` | Live personal portfolio & blog |
+| **Personal Portfolio** | `https://devpipe.net` | Live personal portfolio & blog |
+| **DevPipe AI Labs** | `https://ai-labs.devpipe.net` | Personal inventory of AI tools, experiments, and practical guides |
 | **Agent Dev Kit** | `https://agent-dev-kit.devpipe.net` | Public multi-runtime agent development platform |
 
 ---
