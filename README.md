@@ -120,9 +120,9 @@ Pharmacy-management web application built with Flask and MySQL. Includes invento
 **Visual Impairment Navigation Device**  
 Wearable assistive device combining ultrasonic and laser distance sensors with sonar-style audio feedback. Hardware, embedded systems, and accessibility-focused software.
 
-**[Blackrack.app](https://blackrack.app)**
+**[DevPipe AI Labs](https://ai-labs.devpipe.net)**
 
-Part-time technical lab for deployed AI agents, private/self-hosted infrastructure, and workflow automation. I use it to test OpenClaw runtimes, k3s orchestration, Longhorn storage, Tailscale networking, LiteLLM provider routing, Caddy TLS/reverse proxy patterns, and operational runbooks.
+My personal inventory of AI tools, experiments, and practical guides. I document what I use for AI agents, model routing, workflow automation, and self-hosted infrastructure.
 
 **[NixOS dotfiles](https://github.com/LFTPadilla/nixos-dotfiles)**  
 Reproducible workstation and infrastructure configuration for consistent development environments.
@@ -143,7 +143,7 @@ I run Devpipe as a working infrastructure lab rather than a static architecture 
 
 ## Get in touch
 
-[![Website](https://img.shields.io/badge/devpipe.net-000000?style=flat-square&logo=firefox&logoColor=white)](https://www.devpipe.net/)
+[![DevPipe AI Labs](https://img.shields.io/badge/DevPipe_AI_Labs-000000?style=flat-square&logo=firefox&logoColor=white)](https://ai-labs.devpipe.net)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/luisfelipetejadap)
 [![Email](https://img.shields.io/badge/devpipe@proton.me-8B89CC?style=flat-square&logo=protonmail&logoColor=white)](mailto:devpipe@proton.me)
 
