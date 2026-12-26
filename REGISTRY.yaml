@@ -1,12 +1,12 @@
 # REGISTRY.yaml — GitHub Profile README Platform Catalog
 # Standard: ANRS-1.0 (Agent-Native Repository Specification)
 version: "1.0"
-updated: "2026-08-22"
+updated: "2026-12-26"
 
 profile:
   owner: "LFTPadilla"
   display_name: "Felipe Tejada"
-  role: "AI Native Software Engineer | Agentic Development Systems | Backend, Cloud & Developer Productivity"
+  role: "Forward Deployed Engineer · Production AI Agents, Evals, MCP & Cloud Infrastructure"
   location: "Colombia (GMT-5)"
   languages: ["Spanish (Native)", "English (C1)"]
   url: "https://github.com/LFTPadilla"
@@ -16,26 +16,24 @@ featured_projects:
     name: "agent-dev-kit"
     url: "https://github.com/LFTPadilla/agent-dev-kit"
     live_platform: "https://agent-dev-kit.devpipe.net"
-    description: "Public MIT multi-runtime agent development kit for Codex, Claude Code, Pi, and OpenCode"
+    description: "Public MIT multi-runtime agent development kit with 31 curated skills and honest evals"
+  demo_pipeline_skills:
+    name: "demo-pipeline-skills"
+    url: "https://github.com/LFTPadilla/demo-pipeline-skills"
+    description: "Agent-neutral skills for prototypes, stakeholder reviews, and narrated demo videos"
   portfolio:
     name: "portfolio"
     url: "https://devpipe.net"
-    description: "Personal engineering portfolio, blog, and curated technical archive"
+    description: "Personal engineering portfolio and technical archive"
   devpipe_ai_labs:
     name: "DevPipe AI Labs"
     url: "https://ai-labs.devpipe.net"
     description: "Personal inventory of AI tools, experiments, and practical guides"
 
 sections:
-  - name: "Bio & Introduction"
-    anchor: "hi-im-felipe"
-  - name: "Agentic Development Systems"
-    anchor: "agentic-development-systems"
-  - name: "What I Do"
-    anchor: "what-i-do"
-  - name: "Production Work Highlights"
-    anchor: "production-work-highlights"
-  - name: "Tech Stack & Badges"
-    anchor: "tech-stack"
-  - name: "Contact & Links"
-    anchor: "get-in-touch"
+  - name: "Selected public work"
+    anchor: "selected-public-work"
+  - name: "Core focus"
+    anchor: "core-focus"
+  - name: "Availability and links"
+    anchor: "availability-and-links"
