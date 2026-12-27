@@ -17,7 +17,7 @@ I take AI agents from ambiguous problems to reliable production systems, across 
 - **Agent harnesses and control planes:** MCP servers, sub-agent orchestration, runtime guardrails, structured tool boundaries, and cross-harness skills.
 - **Evals and reliability:** regression suites, adversarial and jailbreak testing, cross-model review loops, and evidence-first debugging.
 - **Cloud and infrastructure:** Python, TypeScript, Kubernetes (K3s), AWS, Docker, GitOps, observability, and secret-isolated deployments.
-- **Production engineering:** 5+ years of delivery, including a cloud migration (about 60% lower cost, about 30% better performance), enterprise SAML2 SSO, and Elasticsearch search and data platforms.
+- **Production engineering:** 5+ years of delivery, including a Heroku-to-AWS cloud migration, enterprise SAML2 SSO, and Elasticsearch search and data platforms.
 
 ## Availability and links
 
