@@ -1,7 +1,7 @@
 # REGISTRY.yaml — GitHub Profile README Platform Catalog
 # Standard: ANRS-1.0 (Agent-Native Repository Specification)
 version: "1.0"
-updated: "2026-12-26"
+updated: "2026-12-28"
 
 profile:
   owner: "LFTPadilla"
@@ -12,6 +12,10 @@ profile:
   url: "https://github.com/LFTPadilla"
 
 featured_projects:
+  typed_intent_broker:
+    name: "typed-intent-broker"
+    url: "https://github.com/LFTPadilla/typed-intent-broker"
+    description: "Zero-dependency Python 3.12+ reference implementation of agents propose, policy decides"
   agent_dev_kit:
     name: "agent-dev-kit"
     url: "https://github.com/LFTPadilla/agent-dev-kit"
@@ -30,9 +34,17 @@ featured_projects:
     url: "https://ai-labs.devpipe.net"
     description: "Personal inventory of AI tools, experiments, and practical guides"
 
+case_studies:
+  - title: "I deleted my LLM router after measuring 4,322 calls"
+    url: "https://devpipe.net/blog/i-deleted-my-llm-router"
+  - title: "Prompts are not policy: five production iterations of a tool budget"
+    url: "https://devpipe.net/blog/prompts-are-not-policy"
+
 sections:
   - name: "Selected public work"
     anchor: "selected-public-work"
+  - name: "Case studies"
+    anchor: "case-studies"
   - name: "Core focus"
     anchor: "core-focus"
   - name: "Availability and links"
